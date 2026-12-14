@@ -11,8 +11,8 @@
     Maps to MMS function Write.
   tactic: impair-process-control
   technique:
-    attack_id: T0855
-    name: Unauthorized Command Message
+    attack_id: T1692.001
+    name: Command Message
   platforms:
     windows:
       psh, cmd:
